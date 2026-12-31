@@ -1,3 +1,14 @@
+<!-- facetbeak:shell v4 -->
+<picture>
+  <source media="(max-width: 610px)" srcset="https://raw.githubusercontent.com/facetbeak/facetbeak/profile-snake/console-mobile.svg">
+  <img width="100%" alt="facetbeak@earth — Linux, C, C++, Python, systems and networks. Project tree and GitHub contribution snake." src="https://raw.githubusercontent.com/facetbeak/facetbeak/profile-snake/console.svg">
+</picture>
+
+[`gloss-android ↗`](https://github.com/facetbeak/gloss-android) · [`chainmaker-cert-store ↗`](https://github.com/facetbeak/chainmaker-cert-store)
+
+<details>
+<summary>Plain text</summary>
+
 <pre>
 <b>facetbeak</b>@earth:~$ fastfetch
 
@@ -17,14 +28,19 @@
 
 <b>facetbeak</b>@earth:~$ cat /etc/motd
 I want a future where every machine ships with its source code.
+
+<b>facetbeak</b>@earth:~$ tree -L 1 --noreport ~/src
+~/src
+├── <a href="https://github.com/facetbeak/gloss-android"><b>gloss-android</b></a>
+│   Turn English or Russian audio and video into bilingual ASS subtitles.
+│   Android · On-device speech recognition · Simplified Chinese translation
+│
+└── <a href="https://github.com/facetbeak/chainmaker-cert-store"><b>chainmaker-cert-store</b></a>
+    Record and verify academic credentials on ChainMaker.
+    Vue 3 · TypeScript · Flask · Go
+
+<b>facetbeak</b>@earth:~$ ./snake --contributions
 </pre>
 
-<!-- facetbeak:terminal-tree v2 -->
-<p><a href="https://github.com/facetbeak/gloss-android"><picture><source media="(max-width: 610px)" srcset="./assets/tree-gloss-mobile.svg"><img align="top" width="100%" src="./assets/tree-gloss.svg" alt="gloss-android — Android app for bilingual ASS subtitles from English or Russian audio and video, with on-device speech recognition and Simplified Chinese translation."></picture></a><a href="https://github.com/facetbeak/chainmaker-cert-store"><picture><source media="(max-width: 610px)" srcset="./assets/tree-chainmaker-mobile.svg"><img align="top" width="100%" src="./assets/tree-chainmaker.svg" alt="chainmaker-cert-store — Record and verify academic credentials on ChainMaker. Vue 3, TypeScript, Flask and Go."></picture></a></p>
-
-
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/facetbeak/facetbeak/profile-snake/snake-dark.svg">
-  <img width="100%" alt="A snake weaving through facetbeak’s GitHub contributions" src="https://raw.githubusercontent.com/facetbeak/facetbeak/profile-snake/snake.svg">
-</picture>
+</details>
+<!-- /facetbeak:shell -->
