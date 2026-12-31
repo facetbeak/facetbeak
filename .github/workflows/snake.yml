@@ -21,6 +21,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - uses: actions/checkout@v4
       - name: Read the public contribution calendar
         uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
         with:
@@ -28,6 +29,9 @@ jobs:
           outputs: |
             dist/snake-dark.svg?palette=github-dark&color_snake=#a3ffce&color_dots=#1a2426,#114333,#14745a,#21b77e,#58e8a5
             dist/snake.svg?palette=github-light&color_snake=#0c5743&color_dots=#e8eeec,#b6ebd4,#71dbae,#28b384,#10956b
+
+      - name: Add terminal animation
+        run: python3 scripts/animate_snake.py dist/snake.svg dist/snake-dark.svg
 
       - name: Publish only the two animations
         shell: bash
