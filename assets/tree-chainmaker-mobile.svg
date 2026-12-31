@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="464" height="116" viewBox="0 0 464 116" role="img" aria-labelledby="t d">
+<title id="t">chainmaker-cert-store</title><desc id="d">Record and verify academic credentials on ChainMaker. Vue 3 · TypeScript · Flask · Go</desc>
+<style>@keyframes f2mproj{0%{opacity:0}18.3333%,100%{opacity:1}}.f2mproj{animation:f2mproj 21s step-end infinite}
+@keyframes f2mline0{0%{opacity:0}19.0714%,100%{opacity:1}}.f2mline0{animation:f2mline0 21s step-end infinite}
+@keyframes f2mline1{0%{opacity:0}19.8095%,100%{opacity:1}}.f2mline1{animation:f2mline1 21s step-end infinite}
+@keyframes f2mline2{0%{opacity:0}20.5476%,100%{opacity:1}}.f2mline2{animation:f2mline2 21s step-end infinite}
+@media(prefers-reduced-motion:reduce){g,rect{animation:none!important}.mask{display:none}}</style>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="15"><path fill="#0c1117" d="M0 0H464V107Q464 116 455 116H9Q0 116 0 107Z"/>
+<g class="f2mproj"><path stroke="#536878" stroke-width="1.5" d="M18.5 0V19"/><path stroke="#536878" stroke-width="1.5" d="M18.5 19h22.05"/><text x="50" y="24" fill="#81e7bd" font-weight="bold" textLength="189.00" lengthAdjust="spacingAndGlyphs">chainmaker-cert-store</text><path stroke="#81e7bd" stroke-width="1.6" fill="none" d="M-10 0L0 -10M-9 -10H0V-1" transform="translate(448 23)"/></g>
+<g class="f2mline0"><text x="50" y="46" fill="#e2e9f1" textLength="342.00" lengthAdjust="spacingAndGlyphs">Record and verify academic credentials</text></g>
+<g class="f2mline1"><text x="50" y="68" fill="#e2e9f1" textLength="126.00" lengthAdjust="spacingAndGlyphs">on ChainMaker.</text></g>
+<g class="f2mline2"><text x="50" y="94" fill="#a5b4c5" textLength="279.00" lengthAdjust="spacingAndGlyphs">Vue 3 · TypeScript · Flask · Go</text></g>
+</g>
+</svg>

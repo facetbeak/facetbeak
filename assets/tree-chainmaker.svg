@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="96" viewBox="0 0 880 96" role="img" aria-labelledby="t d">
+<title id="t">chainmaker-cert-store</title><desc id="d">Record and verify academic credentials on ChainMaker. Vue 3 · TypeScript · Flask · Go</desc>
+<style>@keyframes f2dproj{0%{opacity:0}18.3333%,100%{opacity:1}}.f2dproj{animation:f2dproj 21s step-end infinite}
+@keyframes f2dline0{0%{opacity:0}19.4286%,100%{opacity:1}}.f2dline0{animation:f2dline0 21s step-end infinite}
+@keyframes f2dline1{0%{opacity:0}20.5238%,100%{opacity:1}}.f2dline1{animation:f2dline1 21s step-end infinite}
+@media(prefers-reduced-motion:reduce){g,rect{animation:none!important}.mask{display:none}}</style>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="17"><path fill="#0c1117" d="M0 0H880V87Q880 96 871 96H9Q0 96 0 87Z"/>
+<g class="f2dproj"><path stroke="#536878" stroke-width="1.5" d="M26.11 0V19"/><path stroke="#536878" stroke-width="1.5" d="M26.11 19h25.039000000000005"/><text x="61.88" y="24" fill="#81e7bd" font-weight="bold" textLength="214.62" lengthAdjust="spacingAndGlyphs">chainmaker-cert-store</text><path stroke="#81e7bd" stroke-width="1.6" fill="none" d="M-10 0L0 -10M-9 -10H0V-1" transform="translate(857 23)"/></g>
+<g class="f2dline0"><text x="61.88" y="48" fill="#e2e9f1" textLength="541.66" lengthAdjust="spacingAndGlyphs">Record and verify academic credentials on ChainMaker.</text></g>
+<g class="f2dline1"><text x="61.88" y="72" fill="#a5b4c5" textLength="316.82" lengthAdjust="spacingAndGlyphs">Vue 3 · TypeScript · Flask · Go</text></g>
+</g>
+</svg>
